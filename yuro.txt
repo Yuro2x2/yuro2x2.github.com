@@ -1,3 +1,4 @@
 Clear-Host
-Write-Host "Mit Strg+C beenden" -ForegroundColor DarkGray
-curl.exe ascii.live/parrot
+curl.exe -s --max-time 6 ascii.live/globe
+Write-Host ""
+Write-Host "Fertig!" -ForegroundColor purple
