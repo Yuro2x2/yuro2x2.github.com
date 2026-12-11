@@ -1,1 +1,3 @@
-Write-Host "Hallo es geht wholla" -ForegroundColor Cyan
+Clear-Host
+Write-Host "Mit Strg+C beenden" -ForegroundColor DarkGray
+curl.exe ascii.live/parrot
