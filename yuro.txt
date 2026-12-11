@@ -1,0 +1,1 @@
+Write-Host "Hallo es geht wholla" -ForegroundColor Cyan
