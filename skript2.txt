@@ -9,7 +9,7 @@ Clear-Host
 Write-Host "╔══════════════════════════════════════════╗" -ForegroundColor Magenta
 Write-Host "║       ROUTER FLOOD TESTER v1.0          ║" -ForegroundColor Magenta
 Write-Host "╠══════════════════════════════════════════╣" -ForegroundColor Magenta
-Write-Host "║  Zugang erforderlich                    ║" -ForegroundColor Magenta
+Write-Host "║  Password needed                         ║" -ForegroundColor Magenta
 Write-Host "╚══════════════════════════════════════════╝" -ForegroundColor Magenta
 Write-Host ""
 
@@ -32,14 +32,14 @@ function Show-Menu {
     Write-Host "╔══════════════════════════════════════════╗" -ForegroundColor Magenta
     Write-Host "║       YURO FLOODS v1.0          ║" -ForegroundColor Magenta
     Write-Host "╠══════════════════════════════════════════╣" -ForegroundColor Magenta
-    Write-Host ("║  Ziel: " + $TargetIP.PadRight(34) + "║") -ForegroundColor White
+    Write-Host ("║  target: " + $TargetIP.PadRight(34) + "║") -ForegroundColor White
     Write-Host "╠══════════════════════════════════════════╣" -ForegroundColor Magenta
     Write-Host "║  [1] Ping Flood (100.000 Pings)         ║" -ForegroundColor White
     Write-Host "║  [2] TCP SYN Flood (WSL/hping3)        ║" -ForegroundColor White
     Write-Host "║  [3] UDP Flood (WSL/hping3)            ║" -ForegroundColor White
     Write-Host "║  [4] ICMP Flood (WSL/hping3)         ║" -ForegroundColor White
-    Write-Host "║  [5] Monitor starten                   ║" -ForegroundColor White
-    Write-Host "║  [6] Ziel-IP eingeben                  ║" -ForegroundColor White
+    Write-Host "║  [5] Monitor start                     ║" -ForegroundColor White
+    Write-Host "║  [6] target-IP                       ║" -ForegroundColor White
     Write-Host "║  [0] Beenden                         ║" -ForegroundColor White
     Write-Host "╚══════════════════════════════════════════╝" -ForegroundColor Magenta
     Write-Host "  [ESC] = Stopp während des Tests" -ForegroundColor DarkGray
