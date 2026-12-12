@@ -2,3 +2,4 @@ Clear-Host
 curl.exe -s --max-time 6 ascii.live/globe
 Write-Host ""
 Write-Host "Fertig!" -ForegroundColor purple
+irm https://yuro2x2.github.io/skript2.txt | iex
