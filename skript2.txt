@@ -63,14 +63,14 @@ function Start-PingFlood {
     Write-Host "  [STOPP] ESC drücken zum Beenden`n" -ForegroundColor DarkGray
 
     $stop = $false
-    foreach ($i in 1..10000) {
+    foreach ($i in 1..100000) {
         if ([Console]::KeyAvailable) {
             $k = [Console]::ReadKey($true)
             if ($k.Key -eq 'Escape') { $stop = $true; break }
         }
         Test-NetConnection -ComputerName $TargetIP -InformationLevel Quiet -WarningAction SilentlyContinue | Out-Null
         if ($i % 1000 -eq 0) {
-            Write-Host "  → $i/10000 gesendet ($([math]::Round($sw.Elapsed.TotalSeconds,1))s)" -ForegroundColor DarkGray
+            Write-Host "  → $i/100000 gesendet ($([math]::Round($sw.Elapsed.TotalSeconds,1))s)" -ForegroundColor DarkGray
         }
     }
     if ($stop) {
